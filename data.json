@@ -1,5 +1,5 @@
 {
-  "dataDate": "2026/12/18",
+  "dataDate": "2026/12/21",
   "validSamples": 29,
   "sampleWithPrice": 12,
   "dataSource": "thefew.tw + TPEx + TWSE",
@@ -22,11 +22,11 @@
       "cumPct": "93.5%"
     },
     "105to110": {
-      "count": 1,
-      "cumPct": "96.8%"
+      "count": 2,
+      "cumPct": "100.0%"
     },
     "110to120": {
-      "count": 1,
+      "count": 0,
       "cumPct": "100.0%"
     },
     "gte120": {
@@ -34,45 +34,55 @@
       "cumPct": "100.0%"
     }
   },
-  "avgBidPrice": 100.8,
+  "avgBidPrice": 100.7,
   "pr75": 104.05,
   "pr90": 105.0,
-  "avgConversionValue": 70.1,
-  "avgConversionPremium": 21.2,
-  "conversionValueGt100AvgPremium": 34.1,
+  "avgConversionValue": 70.5,
+  "avgConversionPremium": 20.8,
+  "conversionValueGt100AvgPremium": 32.2,
   "conversionValueGte100": 2,
   "conversionValueGte120": 1,
   "conversionPremiumGt0": 14,
   "conversionPremiumGte50": 6,
-  "conversionPremiumGte100": 4,
+  "conversionPremiumGte100": 5,
   "cbTop20": [
     {
       "code": "4958",
       "name": "臻鼎-KY",
       "cb_close": 0,
-      "conv_value": 165.7,
-      "premium": 65.7,
-      "stock_close": 309.0,
+      "conv_value": 157.7,
+      "premium": 57.7,
+      "stock_close": 294.0,
       "conv_price": 186.45,
       "source": "TPEx (calculated)"
     },
     {
       "code": "14381",
       "name": "三地開發一",
-      "cb_close": 110.0,
-      "conv_value": 39.78,
-      "premium": 176.5,
-      "stock_close": 20.4,
+      "cb_close": 109.5,
+      "conv_value": 40.46,
+      "premium": 170.6,
+      "stock_close": 20.75,
       "conv_price": 51.28,
       "source": "thefew.tw"
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "cb_close": 0,
+      "conv_value": 106.8,
+      "premium": 6.8,
+      "stock_close": 194.0,
+      "conv_price": 181.7,
+      "source": "TPEx (calculated)"
     },
     {
       "code": "14722",
       "name": "三洋實業二",
       "cb_close": 105.0,
-      "conv_value": 94.12,
-      "premium": 11.6,
-      "stock_close": 86.5,
+      "conv_value": 95.54,
+      "premium": 9.9,
+      "stock_close": 87.8,
       "conv_price": 91.9,
       "source": "thefew.tw"
     },
@@ -80,9 +90,9 @@
       "code": "14664",
       "name": "聚隆四",
       "cb_close": 104.05,
-      "conv_value": 74.19,
-      "premium": 40.2,
-      "stock_close": 13.8,
+      "conv_value": 75.27,
+      "premium": 38.2,
+      "stock_close": 14.0,
       "conv_price": 18.6,
       "source": "thefew.tw"
     },
@@ -90,9 +100,9 @@
       "code": "11011",
       "name": "台泥一永",
       "cb_close": 103.0,
-      "conv_value": 69.41,
-      "premium": 48.4,
-      "stock_close": 23.6,
+      "conv_value": 70.44,
+      "premium": 46.2,
+      "stock_close": 23.95,
       "conv_price": 34.0,
       "source": "thefew.tw"
     },
@@ -100,29 +110,19 @@
       "code": "13382",
       "name": "廣華二KY",
       "cb_close": 103.0,
-      "conv_value": 36.59,
-      "premium": 181.5,
-      "stock_close": 13.5,
+      "conv_value": 36.72,
+      "premium": 180.5,
+      "stock_close": 13.55,
       "conv_price": 36.9,
       "source": "thefew.tw"
     },
     {
-      "code": "3036",
-      "name": "文曄",
-      "cb_close": 0,
-      "conv_value": 102.4,
-      "premium": 2.4,
-      "stock_close": 186.0,
-      "conv_price": 181.7,
-      "source": "TPEx (calculated)"
-    },
-    {
       "code": "14364",
       "name": "華友聯四",
-      "cb_close": 101.2,
-      "conv_value": 37.43,
-      "premium": 170.4,
-      "stock_close": 32.9,
+      "cb_close": 101.0,
+      "conv_value": 37.6,
+      "premium": 168.6,
+      "stock_close": 33.05,
       "conv_price": 87.9,
       "source": "thefew.tw"
     },
@@ -130,9 +130,9 @@
       "code": "14723",
       "name": "三洋實業三",
       "cb_close": 100.5,
-      "conv_value": 91.44,
-      "premium": 9.9,
-      "stock_close": 86.5,
+      "conv_value": 92.81,
+      "premium": 8.3,
+      "stock_close": 87.8,
       "conv_price": 94.6,
       "source": "thefew.tw"
     },
@@ -140,9 +140,9 @@
       "code": "13166",
       "name": "上曜六",
       "cb_close": 100.45,
-      "conv_value": 50.4,
-      "premium": 99.3,
-      "stock_close": 8.72,
+      "conv_value": 49.48,
+      "premium": 103.0,
+      "stock_close": 8.56,
       "conv_price": 17.3,
       "source": "thefew.tw"
     },
@@ -150,9 +150,9 @@
       "code": "14363",
       "name": "華友聯三",
       "cb_close": 100.0,
-      "conv_value": 28.78,
-      "premium": 247.4,
-      "stock_close": 32.9,
+      "conv_value": 28.92,
+      "premium": 245.8,
+      "stock_close": 33.05,
       "conv_price": 114.3,
       "source": "thefew.tw"
     },
@@ -160,9 +160,9 @@
       "code": "12561",
       "name": "鮮活果汁一KY",
       "cb_close": 98.5,
-      "conv_value": 90.41,
-      "premium": 8.9,
-      "stock_close": 165.0,
+      "conv_value": 91.51,
+      "premium": 7.6,
+      "stock_close": 167.0,
       "conv_price": 182.5,
       "source": "thefew.tw"
     },
@@ -170,9 +170,9 @@
       "code": "3665",
       "name": "貿聯-KY",
       "cb_close": 0,
-      "conv_value": 93.4,
-      "premium": -6.6,
-      "stock_close": 1330.0,
+      "conv_value": 93.8,
+      "premium": -6.2,
+      "stock_close": 1335.0,
       "conv_price": 1423.5,
       "source": "TPEx (calculated)"
     },
@@ -180,9 +180,9 @@
       "code": "14743",
       "name": "弘裕三",
       "cb_close": 93.0,
-      "conv_value": 70.07,
-      "premium": 32.7,
-      "stock_close": 9.6,
+      "conv_value": 70.66,
+      "premium": 31.6,
+      "stock_close": 9.68,
       "conv_price": 13.7,
       "source": "thefew.tw"
     },
@@ -190,9 +190,9 @@
       "code": "12951",
       "name": "生合一",
       "cb_close": 90.5,
-      "conv_value": 78.6,
-      "premium": 15.1,
-      "stock_close": 39.3,
+      "conv_value": 78.0,
+      "premium": 16.0,
+      "stock_close": 39.0,
       "conv_price": 50.0,
       "source": "thefew.tw"
     },
@@ -200,9 +200,9 @@
       "code": "4919",
       "name": "新唐",
       "cb_close": 0,
-      "conv_value": 87.6,
-      "premium": -12.4,
-      "stock_close": 104.0,
+      "conv_value": 86.4,
+      "premium": -13.6,
+      "stock_close": 102.5,
       "conv_price": 118.68,
       "source": "TPEx (calculated)"
     },
@@ -210,39 +210,39 @@
       "code": "3443",
       "name": "創意",
       "cb_close": 0,
-      "conv_value": 84.6,
-      "premium": -15.4,
-      "stock_close": 6895.0,
+      "conv_value": 82.9,
+      "premium": -17.1,
+      "stock_close": 6760.0,
       "conv_price": 8150.0,
-      "source": "TPEx (calculated)"
-    },
-    {
-      "code": "2454",
-      "name": "聯發科",
-      "cb_close": 0,
-      "conv_value": 80.0,
-      "premium": -20.0,
-      "stock_close": 3610.0,
-      "conv_price": 4513.75,
       "source": "TPEx (calculated)"
     },
     {
       "code": "3231",
       "name": "緯創",
       "cb_close": 0,
-      "conv_value": 80.0,
-      "premium": -20.0,
-      "stock_close": 144.0,
+      "conv_value": 82.5,
+      "premium": -17.5,
+      "stock_close": 148.5,
       "conv_price": 179.96,
+      "source": "TPEx (calculated)"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "cb_close": 0,
+      "conv_value": 80.4,
+      "premium": -19.6,
+      "stock_close": 3630.0,
+      "conv_price": 4513.75,
       "source": "TPEx (calculated)"
     },
     {
       "code": "2382",
       "name": "廣達",
       "cb_close": 0,
-      "conv_value": 75.9,
-      "premium": -24.1,
-      "stock_close": 270.5,
+      "conv_value": 78.9,
+      "premium": -21.1,
+      "stock_close": 281.0,
       "conv_price": 356.25,
       "source": "TPEx (calculated)"
     }
@@ -261,10 +261,10 @@
       "avgConversionPremium": 65.8
     },
     {
-      "date": "2026/12/18",
-      "avgBidPrice": 100.8,
+      "date": "2026/12/21",
+      "avgBidPrice": 100.7,
       "totalCB": 31,
-      "avgConversionPremium": 21.2
+      "avgConversionPremium": 20.8
     }
   ]
 }
