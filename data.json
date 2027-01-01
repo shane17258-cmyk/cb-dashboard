@@ -1,5 +1,5 @@
 {
-  "dataDate": "2026/12/31",
+  "dataDate": "2027/01/01",
   "validSamples": 29,
   "sampleWithPrice": 12,
   "dataSource": "thefew.tw + TPEx + TWSE",
@@ -37,12 +37,12 @@
   "avgBidPrice": 101.0,
   "pr75": 104.0,
   "pr90": 105.0,
-  "avgConversionValue": 71.1,
-  "avgConversionPremium": 21.1,
-  "conversionValueGt100AvgPremium": 29.2,
-  "conversionValueGte100": 2,
+  "avgConversionValue": 70.9,
+  "avgConversionPremium": 21.0,
+  "conversionValueGt100AvgPremium": 18.2,
+  "conversionValueGte100": 3,
   "conversionValueGte120": 1,
-  "conversionPremiumGt0": 14,
+  "conversionPremiumGt0": 15,
   "conversionPremiumGte50": 5,
   "conversionPremiumGte100": 5,
   "cbTop20": [
@@ -50,9 +50,9 @@
       "code": "4958",
       "name": "臻鼎-KY",
       "cb_close": 0,
-      "conv_value": 144.5,
-      "premium": 44.5,
-      "stock_close": 269.5,
+      "conv_value": 144.0,
+      "premium": 44.0,
+      "stock_close": 268.5,
       "conv_price": 186.45,
       "source": "TPEx (calculated)"
     },
@@ -60,9 +60,9 @@
       "code": "3036",
       "name": "文曄",
       "cb_close": 0,
-      "conv_value": 113.9,
-      "premium": 13.9,
-      "stock_close": 207.0,
+      "conv_value": 110.3,
+      "premium": 10.3,
+      "stock_close": 200.5,
       "conv_price": 181.7,
       "source": "TPEx (calculated)"
     },
@@ -157,6 +157,16 @@
       "source": "thefew.tw"
     },
     {
+      "code": "4919",
+      "name": "新唐",
+      "cb_close": 0,
+      "conv_value": 100.3,
+      "premium": 0.3,
+      "stock_close": 119.0,
+      "conv_price": 118.68,
+      "source": "TPEx (calculated)"
+    },
+    {
       "code": "14363",
       "name": "華友聯三",
       "cb_close": 100.0,
@@ -165,16 +175,6 @@
       "stock_close": 35.3,
       "conv_price": 114.3,
       "source": "thefew.tw"
-    },
-    {
-      "code": "4919",
-      "name": "新唐",
-      "cb_close": 0,
-      "conv_value": 97.7,
-      "premium": -2.3,
-      "stock_close": 116.0,
-      "conv_price": 118.68,
-      "source": "TPEx (calculated)"
     },
     {
       "code": "14743",
@@ -200,39 +200,39 @@
       "code": "3665",
       "name": "貿聯-KY",
       "cb_close": 0,
-      "conv_value": 84.7,
-      "premium": -15.3,
-      "stock_close": 1205.0,
+      "conv_value": 84.3,
+      "premium": -15.7,
+      "stock_close": 1200.0,
       "conv_price": 1423.5,
-      "source": "TPEx (calculated)"
-    },
-    {
-      "code": "3443",
-      "name": "創意",
-      "cb_close": 0,
-      "conv_value": 84.1,
-      "premium": -15.9,
-      "stock_close": 6855.0,
-      "conv_price": 8150.0,
       "source": "TPEx (calculated)"
     },
     {
       "code": "3231",
       "name": "緯創",
       "cb_close": 0,
-      "conv_value": 83.1,
-      "premium": -16.9,
-      "stock_close": 149.5,
+      "conv_value": 83.6,
+      "premium": -16.4,
+      "stock_close": 150.5,
       "conv_price": 179.96,
+      "source": "TPEx (calculated)"
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "cb_close": 0,
+      "conv_value": 83.6,
+      "premium": -16.4,
+      "stock_close": 6810.0,
+      "conv_price": 8150.0,
       "source": "TPEx (calculated)"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "cb_close": 0,
-      "conv_value": 82.4,
-      "premium": -17.6,
-      "stock_close": 3720.0,
+      "conv_value": 82.9,
+      "premium": -17.1,
+      "stock_close": 3740.0,
       "conv_price": 4513.75,
       "source": "TPEx (calculated)"
     },
@@ -240,9 +240,9 @@
       "code": "2382",
       "name": "廣達",
       "cb_close": 0,
-      "conv_value": 81.1,
-      "premium": -18.9,
-      "stock_close": 289.0,
+      "conv_value": 79.6,
+      "premium": -20.4,
+      "stock_close": 283.5,
       "conv_price": 356.25,
       "source": "TPEx (calculated)"
     }
@@ -261,10 +261,10 @@
       "avgConversionPremium": 65.8
     },
     {
-      "date": "2026/12/31",
+      "date": "2027/01/01",
       "avgBidPrice": 101.0,
       "totalCB": 31,
-      "avgConversionPremium": 21.1
+      "avgConversionPremium": 21.0
     }
   ]
 }
